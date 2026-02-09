@@ -1,0 +1,17 @@
+{
+  "name": "say-it-right",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node -e \"console.log('Run: npx vercel dev')\"",
+    "lint": "echo \"No lint configured\""
+  },
+  "dependencies": {
+    "openai": "^4.79.0"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.0.20",
+    "typescript": "^5.7.3",
+    "vercel": "^34.0.0"
+  }
+}

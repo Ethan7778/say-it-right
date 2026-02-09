@@ -1,0 +1,8 @@
+{
+  "devCommand": "node -e \"console.log('Vercel dev: serverless only')\"",
+  "functions": {
+    "api/*.ts": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
